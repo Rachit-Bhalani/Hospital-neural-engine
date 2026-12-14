@@ -1,0 +1,27 @@
+# Hospital Neural Engine — Python dependencies
+#
+# TESTED WITH (on NVIDIA GB10 / DGX Spark, CUDA 13):
+#   torch==2.12.1+cu130   diffusers==0.39.0.dev0   pygame==2.6.1
+#   numpy==2.5.0   Pillow==12.2.0   safetensors==0.8.0
+#   huggingface-hub==1.22.0   accelerate==1.12.0
+#
+# ---------------------------------------------------------------------------
+# 1) INSTALL TORCH FIRST, matched to YOUR GPU's CUDA version. Do NOT pin the
+#    +cu130 build below unless you are also on CUDA 13. Pick from pytorch.org:
+#      A100  (CUDA 12.x)  : pip install torch --index-url https://download.pytorch.org/whl/cu121
+#      RTX 5000 Ada (12.x): pip install torch --index-url https://download.pytorch.org/whl/cu121
+#      GB10  (CUDA 13)    : pip install torch --index-url https://download.pytorch.org/whl/cu130
+# ---------------------------------------------------------------------------
+# 2) Then install the rest:  pip install -r requirements.txt
+
+# diffusers must be recent enough to have AutoencoderKLQwenImage.
+# 0.39.0.dev0 is what we tested; >=0.32 should also work. If import fails, use:
+#   pip install "git+https://github.com/huggingface/diffusers.git"
+diffusers>=0.32
+accelerate>=0.30
+safetensors>=0.4
+huggingface-hub>=0.24
+
+numpy>=1.24
+Pillow>=10.0
+pygame>=2.5        # only needed for play.py (the interactive game)

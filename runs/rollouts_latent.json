@@ -1,0 +1,185 @@
+{
+  "model": "diamond_rich_unet_latent_rollout",
+  "checkpoint": "/home/cse/btech/cs1230961/hospital_neural_engine/model/denoiser_final.pt",
+  "device": {
+    "platform": "Linux-5.14.0-570.12.1.el9_6.x86_64-x86_64-with-glibc2.34",
+    "torch": "2.7.1+cu126",
+    "device": "cuda",
+    "name": "NVIDIA A100-SXM4-80GB",
+    "total_mem_gb": 85.1,
+    "capability": "8.0",
+    "cuda": "12.6",
+    "gpu_count": 1
+  },
+  "mode": "autoregressive",
+  "denoise_steps": 20,
+  "summary": {
+    "trajectory_length": 10,
+    "mode": "autoregressive",
+    "denoise_steps": 20,
+    "mean_latency_ms": 965.3,
+    "throughput_fps": 1.036,
+    "mean_ssim": 0.6563,
+    "mean_lpips": 0.0319,
+    "mean_mse": 0.02178,
+    "mean_psnr_db": 17.49,
+    "step_0_ssim": 0.8408,
+    "step_final_ssim": 0.4899,
+    "delta_ssim": -0.3509,
+    "step_0_lpips": 0.0098,
+    "step_final_lpips": 0.0566,
+    "delta_lpips": 0.0468
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action_name": "MOVE",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": "(1, 1) -> (2, 1)",
+      "input_source": "GT_Lat(t=0)",
+      "elapsed_ms": 4852.5,
+      "metrics": {
+        "ssim": 0.8408,
+        "lpips": 0.0098,
+        "mse": 0.00552,
+        "psnr": 22.58
+      }
+    },
+    {
+      "step": 1,
+      "action_name": "MOVE",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": "(2, 1) -> (3, 1)",
+      "input_source": "Latent(t=1)",
+      "elapsed_ms": 548.9,
+      "metrics": {
+        "ssim": 0.7951,
+        "lpips": 0.0133,
+        "mse": 0.00757,
+        "psnr": 21.21
+      }
+    },
+    {
+      "step": 2,
+      "action_name": "MOVE",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": "(3, 1) -> (3, 2)",
+      "input_source": "Latent(t=2)",
+      "elapsed_ms": 530.6,
+      "metrics": {
+        "ssim": 0.7601,
+        "lpips": 0.0173,
+        "mse": 0.00975,
+        "psnr": 20.11
+      }
+    },
+    {
+      "step": 3,
+      "action_name": "MOVE",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": "(3, 2) -> (3, 3)",
+      "input_source": "Latent(t=3)",
+      "elapsed_ms": 531.6,
+      "metrics": {
+        "ssim": 0.7133,
+        "lpips": 0.023,
+        "mse": 0.01379,
+        "psnr": 18.6
+      }
+    },
+    {
+      "step": 4,
+      "action_name": "MOVE",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": "(3, 3) -> (2, 3)",
+      "input_source": "Latent(t=4)",
+      "elapsed_ms": 531.5,
+      "metrics": {
+        "ssim": 0.6713,
+        "lpips": 0.0283,
+        "mse": 0.0175,
+        "psnr": 17.57
+      }
+    },
+    {
+      "step": 5,
+      "action_name": "MOVE",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": "(2, 3) -> (1, 3)",
+      "input_source": "Latent(t=5)",
+      "elapsed_ms": 532.1,
+      "metrics": {
+        "ssim": 0.6265,
+        "lpips": 0.0346,
+        "mse": 0.02271,
+        "psnr": 16.44
+      }
+    },
+    {
+      "step": 6,
+      "action_name": "MOVE",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": "(1, 3) -> (1, 2)",
+      "input_source": "Latent(t=6)",
+      "elapsed_ms": 531.0,
+      "metrics": {
+        "ssim": 0.5884,
+        "lpips": 0.04,
+        "mse": 0.02744,
+        "psnr": 15.62
+      }
+    },
+    {
+      "step": 7,
+      "action_name": "MOVE",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": "(1, 2) -> (1, 1)",
+      "input_source": "Latent(t=7)",
+      "elapsed_ms": 531.4,
+      "metrics": {
+        "ssim": 0.5577,
+        "lpips": 0.0453,
+        "mse": 0.03213,
+        "psnr": 14.93
+      }
+    },
+    {
+      "step": 8,
+      "action_name": "MOVE",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": "(1, 1) -> (2, 1)",
+      "input_source": "Latent(t=8)",
+      "elapsed_ms": 530.9,
+      "metrics": {
+        "ssim": 0.5199,
+        "lpips": 0.0511,
+        "mse": 0.03799,
+        "psnr": 14.2
+      }
+    },
+    {
+      "step": 9,
+      "action_name": "MOVE",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": "(2, 1) -> (3, 1)",
+      "input_source": "Latent(t=9)",
+      "elapsed_ms": 532.3,
+      "metrics": {
+        "ssim": 0.4899,
+        "lpips": 0.0566,
+        "mse": 0.04342,
+        "psnr": 13.62
+      }
+    }
+  ]
+}

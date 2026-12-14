@@ -1,0 +1,1 @@
+Treat the patient_1 at grid coordinates (2, 2). Keep the board and all sprites unchanged except for the visual effect of completing this action. Update the HUD only as required by the action.

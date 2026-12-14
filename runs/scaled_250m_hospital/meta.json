@@ -1,0 +1,21 @@
+{
+  "preset": "scaled-250m",
+  "channels": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "depths": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "cond_channels": 512,
+  "n_targets": 6,
+  "n_hud": 5,
+  "steps": 1500,
+  "best_val_loss": 0.08403286516666413,
+  "total_params": 241902992
+}

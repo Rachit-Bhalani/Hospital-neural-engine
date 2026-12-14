@@ -1,0 +1,39 @@
+#!/bin/bash
+#PBS -P neuro.symbolic.spons
+#PBS -N bench_qwen_ft
+#PBS -l select=1:ngpus=1:ncpus=4
+#PBS -l walltime=01:00:00
+#PBS -j oe
+#PBS -o benchmark_output.log
+
+# ==============================================================================
+# IIT Delhi Pragya Cluster (pragya.iitd.ac.in) Benchmark PBS Script
+# ==============================================================================
+
+# 1. Go to scratch and enter diamond-world-model to activate venv
+cd ~/scratch/diamond-world-model
+if [ -f ".venv-diamond/bin/activate" ]; then
+    source .venv-diamond/bin/activate
+elif [ -f ".venv/bin/activate" ]; then
+    source .venv/bin/activate
+else
+    source .venv-diamond/bin/activate
+fi
+echo "Activated Python: $(which python)"
+
+# 2. Go to hospital_neural_engine
+cd ~/scratch/hospital_neural_engine
+
+echo "Running Fine-Tuned Qwen Benchmark on $(hostname) at $(date)"
+nvidia-smi
+
+# 3. Launch fine-tuned Qwen benchmark with spatial conditioning
+python benchmark_qwen_ft.py \
+    --local-files-only \
+    --frames 20 \
+    --warmup 3 \
+    --steps 40 \
+    --dump runs/qwen_ft_hospital/benchmark_samples \
+    --out runs/qwen_ft_hospital/benchmark_results.json
+
+echo "Benchmark completed at $(date)"

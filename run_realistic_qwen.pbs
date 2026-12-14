@@ -1,0 +1,56 @@
+#!/bin/bash
+#PBS -P col870.cs1230961.course
+#PBS -N realistic_qwen
+#PBS -l select=1:ngpus=1:ncpus=4
+#PBS -l walltime=00:30:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/realistic_qwen_job.log
+
+export PYTHONUNBUFFERED=1
+
+# ==============================================================================
+# IIT Delhi Pragya Cluster PBS Batch Script for Realistic Qwen Game Engine
+# ==============================================================================
+
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+echo "=============================================================================="
+echo "Job ID:    $PBS_JOBID"
+echo "Host:      $(hostname)"
+echo "Directory: $(pwd)"
+echo "Date:      $(date)"
+echo "=============================================================================="
+nvidia-smi
+
+# 1. Point to cached Qwen-Image-Edit-2511 model
+export HF_HUB_CACHE=/home/cse/staff/sanyam.cstaff/.cache/huggingface/hub
+export HF_HOME=/home/cse/staff/sanyam.cstaff/.cache/huggingface
+export HF_HUB_OFFLINE=1
+
+# 2. Activate python virtual environment
+if [ -f "/home/cse/btech/cs1230961/hospital_neural_engine/.venv/bin/activate" ]; then
+    source "/home/cse/btech/cs1230961/hospital_neural_engine/.venv/bin/activate"
+elif [ -f "/home/cse/staff/sanyam.cstaff/scratch/diamond-world-model/.venv-diamond/bin/activate" ]; then
+    source "/home/cse/staff/sanyam.cstaff/scratch/diamond-world-model/.venv-diamond/bin/activate"
+fi
+
+echo "Activated Python: $(which python3)"
+
+# 3. Experiment 1: Native Flow Matching Euler Sampler + Exact Grid Cell Isolation + Resting Background Restoration
+echo ""
+echo ">>> RUNNING FLOW-MATCHING SAMPLER + EXACT GRID CELL ISOLATION + RESTING ENTITY RESTORATION <<<"
+python3 play_qwen_realistic.py \
+    --mode rollout \
+    --frames 5 \
+    --steps 25 \
+    --sampler flow \
+    --spatial \
+    --isolate-cells \
+    --dump realistic_qwen_samples_refined \
+    --device cuda
+
+# Link for downstream compatibility
+rm -rf realistic_qwen_samples
+cp -r realistic_qwen_samples_refined realistic_qwen_samples
+
+echo "Job completed at $(date)"

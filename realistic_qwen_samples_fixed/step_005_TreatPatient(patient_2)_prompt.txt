@@ -1,0 +1,1 @@
+In Picture 1, at grid coordinates (3, 2), the healthcare professional in the white lab coat attends to patient_2 resting in the pediatric bed, leaning forward attentively towards the bed to adjust the apparatus. Crucial: Do not overlap the patient's head or body in the bed. Update HUD Patients Treated: 2/4, Score: 2/8. Keep all other rooms completely unchanged.

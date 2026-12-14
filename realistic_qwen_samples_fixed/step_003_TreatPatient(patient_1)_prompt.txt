@@ -1,0 +1,1 @@
+In Picture 1, at grid coordinates (2, 2), the healthcare professional in the white lab coat attends to patient_1 in the wheelchair, leaning forward attentively to check vitals. Crucial: Do not clip or overlap the character onto the patient or wheelchair. Update HUD Patients Treated: 1/4, Score: 1/8. Keep all other rooms completely unchanged.

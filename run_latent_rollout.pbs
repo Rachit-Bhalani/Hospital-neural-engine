@@ -1,0 +1,36 @@
+#!/bin/bash
+#PBS -P col870.cs1230961.course
+#PBS -N latent_rollout
+#PBS -l select=1:ngpus=1:ncpus=4
+#PBS -l walltime=01:00:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/latent_rollout_output.log
+
+# ==============================================================================
+# Pragya Cluster Latent Autoregressive Rollout PBS Script
+# Ensure output is unbuffered
+export PYTHONUNBUFFERED=1
+
+# Setup network proxy
+export http_proxy=http://proxy22.iitd.ernet.in:3128
+export https_proxy=http://proxy22.iitd.ernet.in:3128
+export ftp_proxy=http://proxy22.iitd.ernet.in:3128
+
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+if [ -f ".venv/bin/activate" ]; then
+    source ".venv/bin/activate"
+fi
+echo "Activated Python: $(which python3)"
+
+echo "Running Latent Rollout on $(hostname) at $(date)"
+nvidia-smi
+
+python3 latent_rollout.py \
+    --frames 10 \
+    --steps 20 \
+    --mode autoregressive \
+    --dump runs/rollouts_latent \
+    --out runs/rollouts_latent.json
+
+echo "Latent Rollout completed at $(date)"

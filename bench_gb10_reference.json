@@ -1,0 +1,120 @@
+{
+  "info": {
+    "platform": "Linux-6.17.0-1026-nvidia-aarch64-with-glibc2.39",
+    "torch": "2.12.1+cu130",
+    "device": "cuda",
+    "name": "NVIDIA GB10",
+    "total_mem_gb": 130.7,
+    "capability": "12.1",
+    "cuda": "13.0"
+  },
+  "frames": 8,
+  "warmup": 2,
+  "configs": [
+    {
+      "encode": {
+        "mean_ms": 382.0,
+        "p50_ms": 382.1,
+        "p90_ms": 382.8,
+        "std_ms": 0.8
+      },
+      "denoise": {
+        "mean_ms": 358.5,
+        "p50_ms": 358.7,
+        "p90_ms": 359.2,
+        "std_ms": 0.8
+      },
+      "decode": {
+        "mean_ms": 612.5,
+        "p50_ms": 612.3,
+        "p90_ms": 614.4,
+        "std_ms": 1.5
+      },
+      "upsample": {
+        "mean_ms": 0.0,
+        "p50_ms": 0.0,
+        "p90_ms": 0.0,
+        "std_ms": 0.0
+      },
+      "total": {
+        "mean_ms": 1353.1,
+        "p50_ms": 1352.4,
+        "p90_ms": 1356.2,
+        "std_ms": 2.0
+      },
+      "fps": 0.74,
+      "denoise_steps": 10,
+      "n_timed": 8
+    },
+    {
+      "encode": {
+        "mean_ms": 385.4,
+        "p50_ms": 385.1,
+        "p90_ms": 388.0,
+        "std_ms": 1.8
+      },
+      "denoise": {
+        "mean_ms": 713.6,
+        "p50_ms": 713.7,
+        "p90_ms": 715.0,
+        "std_ms": 1.1
+      },
+      "decode": {
+        "mean_ms": 613.8,
+        "p50_ms": 614.5,
+        "p90_ms": 615.6,
+        "std_ms": 1.8
+      },
+      "upsample": {
+        "mean_ms": 0.0,
+        "p50_ms": 0.0,
+        "p90_ms": 0.0,
+        "std_ms": 0.0
+      },
+      "total": {
+        "mean_ms": 1712.8,
+        "p50_ms": 1712.4,
+        "p90_ms": 1716.0,
+        "std_ms": 3.1
+      },
+      "fps": 0.58,
+      "denoise_steps": 20,
+      "n_timed": 8
+    },
+    {
+      "encode": {
+        "mean_ms": 384.5,
+        "p50_ms": 384.8,
+        "p90_ms": 385.3,
+        "std_ms": 0.9
+      },
+      "denoise": {
+        "mean_ms": 1064.3,
+        "p50_ms": 1064.2,
+        "p90_ms": 1066.0,
+        "std_ms": 1.3
+      },
+      "decode": {
+        "mean_ms": 613.8,
+        "p50_ms": 613.5,
+        "p90_ms": 615.9,
+        "std_ms": 1.7
+      },
+      "upsample": {
+        "mean_ms": 0.0,
+        "p50_ms": 0.0,
+        "p90_ms": 0.0,
+        "std_ms": 0.0
+      },
+      "total": {
+        "mean_ms": 2062.7,
+        "p50_ms": 2062.2,
+        "p90_ms": 2066.1,
+        "std_ms": 2.8
+      },
+      "fps": 0.48,
+      "denoise_steps": 30,
+      "n_timed": 8
+    }
+  ]
+}

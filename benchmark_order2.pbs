@@ -1,0 +1,38 @@
+#!/bin/bash
+#PBS -P col870.cs1230961.course
+#PBS -N bench_order2
+#PBS -l select=1:ngpus=1:ncpus=4
+#PBS -l walltime=00:30:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/benchmark_order2_output.log
+
+# ==============================================================================
+# IIT Delhi Pragya Cluster Heun Order-2 Benchmark PBS Script (30 Steps)
+# ==============================================================================
+
+export PYTHONUNBUFFERED=1
+
+# Setup network proxy
+export http_proxy=http://proxy22.iitd.ernet.in:3128
+export https_proxy=http://proxy22.iitd.ernet.in:3128
+export ftp_proxy=http://proxy22.iitd.ernet.in:3128
+
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+if [ -f ".venv/bin/activate" ]; then
+    source ".venv/bin/activate"
+fi
+echo "Activated Python: $(which python3)"
+
+echo "Running 2nd-Order Heun Benchmark (30 steps) on $(hostname) at $(date)"
+nvidia-smi
+
+python3 benchmark_order2.py \
+    --order 2 \
+    --steps 30 \
+    --frames 15 \
+    --warmup 3 \
+    --dump runs/benchmark_order2 \
+    --out runs/bench_order2.json
+
+echo "Benchmark completed at $(date)"

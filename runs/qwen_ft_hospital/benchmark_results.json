@@ -1,0 +1,641 @@
+{
+  "model": "Qwen/Qwen-Image-Edit-2511",
+  "lora_checkpoint": "runs/qwen_sft_hospital/lora_final.pt",
+  "device": {
+    "platform": "Linux-5.14.0-570.12.1.el9_6.x86_64-x86_64-with-glibc2.34",
+    "torch": "2.7.1+cu126",
+    "device": "cuda",
+    "name": "NVIDIA A100-SXM4-80GB",
+    "total_mem_gb": 85.1,
+    "capability": "8.0",
+    "cuda": "12.6",
+    "gpu_count": 1
+  },
+  "frames": 20,
+  "warmup": 3,
+  "steps": 40,
+  "true_cfg_scale": 4.0,
+  "guidance_scale": 1.0,
+  "spatial_conditioning": true,
+  "frames_detail": [
+    {
+      "frame": 0,
+      "warmup": true,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          1,
+          1
+        ],
+        "to": [
+          2,
+          1
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (1, 1) to grid coordinates (2, 1). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 50206.59,
+      "metrics": {
+        "mse": 0.00261,
+        "psnr": 25.83,
+        "ssim": 0.8717,
+        "lpips": 0.0021
+      }
+    },
+    {
+      "frame": 1,
+      "warmup": true,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          2,
+          1
+        ],
+        "to": [
+          2,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (2, 1) to grid coordinates (2, 2). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21171.03,
+      "metrics": {
+        "mse": 0.00263,
+        "psnr": 25.8,
+        "ssim": 0.8705,
+        "lpips": 0.0021
+      }
+    },
+    {
+      "frame": 2,
+      "warmup": true,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          2,
+          2
+        ],
+        "to": [
+          3,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (2, 2) to grid coordinates (3, 2). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21126.98,
+      "metrics": {
+        "mse": 0.00311,
+        "psnr": 25.07,
+        "ssim": 0.8624,
+        "lpips": 0.0025
+      }
+    },
+    {
+      "frame": 3,
+      "warmup": false,
+      "action_name": "TREAT",
+      "requested_key": "Space",
+      "key_used": "Space",
+      "action_id": 4,
+      "transition": {
+        "target": "patient_1",
+        "int_changes": {
+          "patient_treated": [
+            0,
+            1
+          ],
+          "total_score": [
+            0,
+            1
+          ]
+        }
+      },
+      "prompt": "Treat the patient_1 at grid coordinates (2, 2). The second input image is the spatial conditioning map. Use it only as positional guidance if it contains spatial information; do not reproduce the heatmap or its colors. Keep the board and all sprites unchanged except for the visual effect of completing this action. Update the HUD only as required by the action.",
+      "elapsed_ms": 21039.43,
+      "metrics": {
+        "mse": 0.00442,
+        "psnr": 23.55,
+        "ssim": 0.8553,
+        "lpips": 0.0033
+      }
+    },
+    {
+      "frame": 4,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          3,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (3, 2) to grid coordinates (3, 3). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21124.68,
+      "metrics": {
+        "mse": 0.00297,
+        "psnr": 25.27,
+        "ssim": 0.8641,
+        "lpips": 0.0024
+      }
+    },
+    {
+      "frame": 5,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "A",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": {
+        "from": [
+          3,
+          3
+        ],
+        "to": [
+          2,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite left from grid coordinates (3, 3) to grid coordinates (2, 3). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21124.25,
+      "metrics": {
+        "mse": 0.00313,
+        "psnr": 25.04,
+        "ssim": 0.8608,
+        "lpips": 0.0025
+      }
+    },
+    {
+      "frame": 6,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "S",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": {
+        "from": [
+          2,
+          3
+        ],
+        "to": [
+          2,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite down from grid coordinates (2, 3) to grid coordinates (2, 2). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21131.19,
+      "metrics": {
+        "mse": 0.00308,
+        "psnr": 25.12,
+        "ssim": 0.8634,
+        "lpips": 0.0024
+      }
+    },
+    {
+      "frame": 7,
+      "warmup": false,
+      "action_name": "TREAT",
+      "requested_key": "Space",
+      "key_used": "Space",
+      "action_id": 4,
+      "transition": {
+        "target": "patient_1",
+        "int_changes": {
+          "patient_treated": [
+            1,
+            2
+          ],
+          "total_score": [
+            1,
+            2
+          ]
+        }
+      },
+      "prompt": "Treat the patient_1 at grid coordinates (2, 2). The second input image is the spatial conditioning map. Use it only as positional guidance if it contains spatial information; do not reproduce the heatmap or its colors. Keep the board and all sprites unchanged except for the visual effect of completing this action. Update the HUD only as required by the action.",
+      "elapsed_ms": 21058.75,
+      "metrics": {
+        "mse": 0.00619,
+        "psnr": 22.08,
+        "ssim": 0.8378,
+        "lpips": 0.0043
+      }
+    },
+    {
+      "frame": 8,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          2,
+          2
+        ],
+        "to": [
+          2,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (2, 2) to grid coordinates (2, 3). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21147.29,
+      "metrics": {
+        "mse": 0.0032,
+        "psnr": 24.94,
+        "ssim": 0.8593,
+        "lpips": 0.0025
+      }
+    },
+    {
+      "frame": 9,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          2,
+          3
+        ],
+        "to": [
+          3,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (2, 3) to grid coordinates (3, 3). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21181.14,
+      "metrics": {
+        "mse": 0.00308,
+        "psnr": 25.12,
+        "ssim": 0.8651,
+        "lpips": 0.0024
+      }
+    },
+    {
+      "frame": 10,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "S",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": {
+        "from": [
+          3,
+          3
+        ],
+        "to": [
+          3,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite down from grid coordinates (3, 3) to grid coordinates (3, 2). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21181.79,
+      "metrics": {
+        "mse": 0.00313,
+        "psnr": 25.04,
+        "ssim": 0.8608,
+        "lpips": 0.0025
+      }
+    },
+    {
+      "frame": 11,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          4,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (3, 2) to grid coordinates (4, 2). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21181.47,
+      "metrics": {
+        "mse": 0.00291,
+        "psnr": 25.36,
+        "ssim": 0.8672,
+        "lpips": 0.0023
+      }
+    },
+    {
+      "frame": 12,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "A",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": {
+        "from": [
+          4,
+          2
+        ],
+        "to": [
+          3,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite left from grid coordinates (4, 2) to grid coordinates (3, 2). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21211.08,
+      "metrics": {
+        "mse": 0.00263,
+        "psnr": 25.8,
+        "ssim": 0.8712,
+        "lpips": 0.0021
+      }
+    },
+    {
+      "frame": 13,
+      "warmup": false,
+      "action_name": "TREAT",
+      "requested_key": "Space",
+      "key_used": "Space",
+      "action_id": 4,
+      "transition": {
+        "target": "patient_1",
+        "int_changes": {
+          "patient_treated": [
+            2,
+            3
+          ],
+          "total_score": [
+            2,
+            3
+          ]
+        }
+      },
+      "prompt": "Treat the patient_1 at grid coordinates (2, 2). The second input image is the spatial conditioning map. Use it only as positional guidance if it contains spatial information; do not reproduce the heatmap or its colors. Keep the board and all sprites unchanged except for the visual effect of completing this action. Update the HUD only as required by the action.",
+      "elapsed_ms": 21153.77,
+      "metrics": {
+        "mse": 0.00317,
+        "psnr": 24.99,
+        "ssim": 0.8607,
+        "lpips": 0.0026
+      }
+    },
+    {
+      "frame": 14,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          3,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (3, 2) to grid coordinates (3, 3). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21256.54,
+      "metrics": {
+        "mse": 0.00302,
+        "psnr": 25.2,
+        "ssim": 0.8648,
+        "lpips": 0.0024
+      }
+    },
+    {
+      "frame": 15,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          3,
+          3
+        ],
+        "to": [
+          3,
+          4
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (3, 3) to grid coordinates (3, 4). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21233.25,
+      "metrics": {
+        "mse": 0.0033,
+        "psnr": 24.81,
+        "ssim": 0.8589,
+        "lpips": 0.0026
+      }
+    },
+    {
+      "frame": 16,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "A",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": {
+        "from": [
+          3,
+          4
+        ],
+        "to": [
+          2,
+          4
+        ]
+      },
+      "prompt": "Move the player_admin sprite left from grid coordinates (3, 4) to grid coordinates (2, 4). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21290.73,
+      "metrics": {
+        "mse": 0.00291,
+        "psnr": 25.35,
+        "ssim": 0.8604,
+        "lpips": 0.0023
+      }
+    },
+    {
+      "frame": 17,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "A",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": {
+        "from": [
+          2,
+          4
+        ],
+        "to": [
+          1,
+          4
+        ]
+      },
+      "prompt": "Move the player_admin sprite left from grid coordinates (2, 4) to grid coordinates (1, 4). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21309.33,
+      "metrics": {
+        "mse": 0.00273,
+        "psnr": 25.64,
+        "ssim": 0.866,
+        "lpips": 0.0022
+      }
+    },
+    {
+      "frame": 18,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "S",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": {
+        "from": [
+          1,
+          4
+        ],
+        "to": [
+          1,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite down from grid coordinates (1, 4) to grid coordinates (1, 3). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21295.43,
+      "metrics": {
+        "mse": 0.00296,
+        "psnr": 25.28,
+        "ssim": 0.8614,
+        "lpips": 0.0024
+      }
+    },
+    {
+      "frame": 19,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          1,
+          3
+        ],
+        "to": [
+          2,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (1, 3) to grid coordinates (2, 3). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21299.42,
+      "metrics": {
+        "mse": 0.00272,
+        "psnr": 25.66,
+        "ssim": 0.8693,
+        "lpips": 0.0022
+      }
+    },
+    {
+      "frame": 20,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "S",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": {
+        "from": [
+          2,
+          3
+        ],
+        "to": [
+          2,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite down from grid coordinates (2, 3) to grid coordinates (2, 2). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21315.74,
+      "metrics": {
+        "mse": 0.00312,
+        "psnr": 25.06,
+        "ssim": 0.8621,
+        "lpips": 0.0025
+      }
+    },
+    {
+      "frame": 21,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          2,
+          2
+        ],
+        "to": [
+          3,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (2, 2) to grid coordinates (3, 2). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21318.39,
+      "metrics": {
+        "mse": 0.00303,
+        "psnr": 25.18,
+        "ssim": 0.8608,
+        "lpips": 0.0024
+      }
+    },
+    {
+      "frame": 22,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          3,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (3, 2) to grid coordinates (3, 3). The second input image is the spatial conditioning map. In that map, the red channel marks the source/from grid cell and the green channel marks the destination/to grid cell. Use it only to determine the exact spatial location of the requested change. Do not reproduce the heatmap or its colors in the output. Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 21321.4,
+      "metrics": {
+        "mse": 0.00302,
+        "psnr": 25.2,
+        "ssim": 0.8628,
+        "lpips": 0.0024
+      }
+    }
+  ],
+  "summary": {
+    "n_timed": 20,
+    "mean_ms": 21208.75,
+    "p50_ms": 21196.44,
+    "p90_ms": 21316.01,
+    "std_ms": 87.19,
+    "fps": 0.047,
+    "mean_ssim": 0.8616,
+    "mean_lpips": 0.0025,
+    "mean_mse": 0.00324,
+    "mean_psnr_db": 24.98
+  }
+}

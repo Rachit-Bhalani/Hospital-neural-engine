@@ -1,0 +1,93 @@
+{
+  "timestamp": "2026-11-06 12:54:13",
+  "steps": 25,
+  "cfg_scale": 2.0,
+  "device": "cuda",
+  "results": [
+    {
+      "step": 1,
+      "action": "MoveRight",
+      "from_pos": [
+        1,
+        1
+      ],
+      "to_pos": [
+        2,
+        1
+      ],
+      "latency_s": 110.78003549575806,
+      "from_mae": 39.076351165771484,
+      "to_mae": 43.733558654785156,
+      "avg_static_mae": 12.693256752831596,
+      "max_static_mae": 58.89583206176758
+    },
+    {
+      "step": 2,
+      "action": "MoveUp",
+      "from_pos": [
+        2,
+        1
+      ],
+      "to_pos": [
+        2,
+        2
+      ],
+      "latency_s": 85.69908213615417,
+      "from_mae": 48.9040412902832,
+      "to_mae": 34.94092559814453,
+      "avg_static_mae": 4.634244356836591,
+      "max_static_mae": 11.842642784118652
+    },
+    {
+      "step": 3,
+      "action": "TreatPatient(patient_1)",
+      "from_pos": [
+        2,
+        2
+      ],
+      "to_pos": [
+        2,
+        2
+      ],
+      "latency_s": 85.80976891517639,
+      "from_mae": 20.408117294311523,
+      "to_mae": 20.408117294311523,
+      "avg_static_mae": 7.162961784998576,
+      "max_static_mae": 30.068452835083008
+    },
+    {
+      "step": 4,
+      "action": "MoveRight",
+      "from_pos": [
+        2,
+        2
+      ],
+      "to_pos": [
+        3,
+        2
+      ],
+      "latency_s": 85.51928186416626,
+      "from_mae": 3.811967134475708,
+      "to_mae": 4.538877964019775,
+      "avg_static_mae": 3.0877046414784024,
+      "max_static_mae": 4.560695648193359
+    },
+    {
+      "step": 5,
+      "action": "TreatPatient(patient_2)",
+      "from_pos": [
+        3,
+        2
+      ],
+      "to_pos": [
+        3,
+        2
+      ],
+      "latency_s": 86.04819416999817,
+      "from_mae": 8.67105484008789,
+      "to_mae": 8.67105484008789,
+      "avg_static_mae": 3.137879800796509,
+      "max_static_mae": 5.559731960296631
+    }
+  ]
+}

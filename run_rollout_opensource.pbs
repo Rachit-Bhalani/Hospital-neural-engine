@@ -1,0 +1,37 @@
+#!/bin/bash
+#PBS -P neuro.symbolic.spons
+#PBS -q debug
+#PBS -N opensource_rollout
+#PBS -l select=1:ngpus=2:ncpus=8:mem=128gb
+#PBS -l walltime=00:30:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/opensource_rollout_v2.log
+
+export PYTHONUNBUFFERED=1
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+echo "=============================================================================="
+echo "Job ID:    $PBS_JOBID"
+echo "Host:      $(hostname)"
+echo "Directory: $(pwd)"
+echo "Date:      $(date)"
+echo "GPUs:      $CUDA_VISIBLE_DEVICES"
+echo "=============================================================================="
+nvidia-smi --query-gpu=index,name,memory.total,memory.free --format=csv
+
+export HF_HUB_CACHE=/home/cse/staff/sanyam.cstaff/.cache/huggingface/hub
+export HF_HOME=/home/cse/staff/sanyam.cstaff/.cache/huggingface
+export HF_HUB_OFFLINE=1
+
+source /home/cse/btech/cs1230961/hospital_neural_engine/.venv/bin/activate
+echo "Activated Python: $(which python3)"
+
+python3 rollout_opensource.py \
+    --out runs/opensource_rollout_v2 \
+    --width 896 \
+    --height 1024 \
+    --steps 30 \
+    --cfg 4.0 \
+    --seed 42
+
+echo "Job finished at $(date)"

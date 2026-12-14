@@ -1,0 +1,1 @@
+Move the player_admin sprite right from grid coordinates (1, 1) to grid coordinates (2, 1). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.

@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -P col870.cs1230961.course
+#PBS -N test_pos
+#PBS -l select=1:ngpus=1:ncpus=4
+#PBS -l walltime=00:15:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/test_pos.log
+
+export PYTHONUNBUFFERED=1
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+export HF_HUB_CACHE=/home/cse/staff/sanyam.cstaff/.cache/huggingface/hub
+export HF_HOME=/home/cse/staff/sanyam.cstaff/.cache/huggingface
+export HF_HUB_OFFLINE=1
+
+source /home/cse/btech/cs1230961/hospital_neural_engine/.venv/bin/activate
+echo "Running test_base_pos.py on $(hostname)..."
+python3 test_base_pos.py
+echo "Done at $(date)"

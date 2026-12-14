@@ -1,0 +1,40 @@
+#!/bin/bash
+#PBS -P col870.cs1230961.course
+#PBS -N exp_antihallucination
+#PBS -l select=1:ngpus=1:ncpus=4
+#PBS -l walltime=00:30:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/exp_antihallucination.log
+
+export PYTHONUNBUFFERED=1
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+echo "=============================================================================="
+echo "Job ID:    $PBS_JOBID"
+echo "Host:      $(hostname)"
+echo "Directory: $(pwd)"
+echo "Date:      $(date)"
+echo "=============================================================================="
+
+# 1. Point to cached Qwen-Image-Edit-2511 model
+export HF_HUB_CACHE=/home/cse/staff/sanyam.cstaff/.cache/huggingface/hub
+export HF_HOME=/home/cse/staff/sanyam.cstaff/.cache/huggingface
+export HF_HUB_OFFLINE=1
+
+# 2. Activate python virtual environment
+source /home/cse/btech/cs1230961/hospital_neural_engine/.venv/bin/activate
+
+echo "Activated Python: $(which python3)"
+nvidia-smi
+
+# 3. Run Diffusion Anti-Hallucination Suite (Pure Diffusion Model Generation)
+echo ""
+echo ">>> RUNNING DIFFUSION ANTI-HALLUCINATION SUITE (QWEN-IMAGE-EDIT) <<<"
+python3 experiment_anti_hallucination.py \
+    --steps 25 \
+    --cfg 2.0 \
+    --out neural_diffusion_exp1 \
+    --device cuda
+
+echo "Job completed at $(date)"
+

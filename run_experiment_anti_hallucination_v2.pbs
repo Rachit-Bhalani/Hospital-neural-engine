@@ -1,0 +1,38 @@
+#!/bin/bash
+#PBS -P col870.cs1230961.course
+#PBS -q debug
+#PBS -N exp_antihallucination_v2
+#PBS -l select=1:ngpus=1:ncpus=4
+#PBS -l walltime=00:15:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/exp_antihallucination_v2.log
+
+export PYTHONUNBUFFERED=1
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+echo "=============================================================================="
+echo "Job ID:    $PBS_JOBID"
+echo "Host:      $(hostname)"
+echo "Directory: $(pwd)"
+echo "Date:      $(date)"
+echo "=============================================================================="
+
+export HF_HUB_CACHE=/home/cse/staff/sanyam.cstaff/.cache/huggingface/hub
+export HF_HOME=/home/cse/staff/sanyam.cstaff/.cache/huggingface
+export HF_HUB_OFFLINE=1
+
+source /home/cse/btech/cs1230961/hospital_neural_engine/.venv/bin/activate
+echo "Activated Python: $(which python3)"
+nvidia-smi
+
+# Run V2 Anti-Hallucination Suite (Anti-Bleed, Scale Grounding, Step 4 Fix)
+echo ""
+echo ">>> RUNNING DIFFUSION ANTI-HALLUCINATION SUITE V2 <<<"
+python3 experiment_anti_hallucination_v2.py \
+    --steps 25 \
+    --cfg 2.0 \
+    --out neural_diffusion_exp2 \
+    --device cuda
+
+echo "Job completed at $(date)"
+

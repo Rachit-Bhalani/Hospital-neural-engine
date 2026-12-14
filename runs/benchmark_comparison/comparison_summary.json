@@ -1,0 +1,347 @@
+[
+  {
+    "frame": 0,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": true,
+    "original": {
+      "ssim": 0.0,
+      "lpips": 0.0
+    },
+    "scaled_unet": {
+      "ssim": 0.0,
+      "lpips": 0.0
+    }
+  },
+  {
+    "frame": 1,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": true,
+    "original": {
+      "ssim": 0.0,
+      "lpips": 0.0
+    },
+    "scaled_unet": {
+      "ssim": 0.0,
+      "lpips": 0.0
+    }
+  },
+  {
+    "frame": 2,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": true,
+    "original": {
+      "ssim": 0.0,
+      "lpips": 0.0
+    },
+    "scaled_unet": {
+      "ssim": 0.0,
+      "lpips": 0.0
+    }
+  },
+  {
+    "frame": 3,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8415,
+      "lpips": 0.0042
+    },
+    "scaled_unet": {
+      "ssim": 0.9827,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 4,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8415,
+      "lpips": 0.0042
+    },
+    "scaled_unet": {
+      "ssim": 0.9827,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 5,
+    "action": "MOVE",
+    "key": "A",
+    "transition": "(4, 4) -> (3, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8395,
+      "lpips": 0.0046
+    },
+    "scaled_unet": {
+      "ssim": 0.9809,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 6,
+    "action": "MOVE",
+    "key": "A",
+    "transition": "(4, 4) -> (3, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8395,
+      "lpips": 0.0046
+    },
+    "scaled_unet": {
+      "ssim": 0.9809,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 7,
+    "action": "MOVE",
+    "key": "S",
+    "transition": "(3, 4) -> (3, 3)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8422,
+      "lpips": 0.0041
+    },
+    "scaled_unet": {
+      "ssim": 0.983,
+      "lpips": 0.0015
+    }
+  },
+  {
+    "frame": 8,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 3) -> (4, 3)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8405,
+      "lpips": 0.0046
+    },
+    "scaled_unet": {
+      "ssim": 0.983,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 9,
+    "action": "MOVE",
+    "key": "A",
+    "transition": "(4, 4) -> (3, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8395,
+      "lpips": 0.0046
+    },
+    "scaled_unet": {
+      "ssim": 0.9809,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 10,
+    "action": "MOVE",
+    "key": "A",
+    "transition": "(4, 4) -> (3, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8395,
+      "lpips": 0.0046
+    },
+    "scaled_unet": {
+      "ssim": 0.9809,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 11,
+    "action": "MOVE",
+    "key": "A",
+    "transition": "(4, 4) -> (3, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8395,
+      "lpips": 0.0046
+    },
+    "scaled_unet": {
+      "ssim": 0.9809,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 12,
+    "action": "MOVE",
+    "key": "A",
+    "transition": "(3, 4) -> (2, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.84,
+      "lpips": 0.0044
+    },
+    "scaled_unet": {
+      "ssim": 0.9841,
+      "lpips": 0.0014
+    }
+  },
+  {
+    "frame": 13,
+    "action": "MOVE",
+    "key": "A",
+    "transition": "(2, 4) -> (1, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8401,
+      "lpips": 0.0044
+    },
+    "scaled_unet": {
+      "ssim": 0.9842,
+      "lpips": 0.0014
+    }
+  },
+  {
+    "frame": 14,
+    "action": "MOVE",
+    "key": "S",
+    "transition": "(1, 4) -> (1, 3)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8392,
+      "lpips": 0.0044
+    },
+    "scaled_unet": {
+      "ssim": 0.9835,
+      "lpips": 0.0014
+    }
+  },
+  {
+    "frame": 15,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(2, 3) -> (3, 3)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8426,
+      "lpips": 0.0044
+    },
+    "scaled_unet": {
+      "ssim": 0.9823,
+      "lpips": 0.0018
+    }
+  },
+  {
+    "frame": 16,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 3) -> (4, 3)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8405,
+      "lpips": 0.0046
+    },
+    "scaled_unet": {
+      "ssim": 0.983,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 17,
+    "action": "MOVE",
+    "key": "W",
+    "transition": "(4, 3) -> (4, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8429,
+      "lpips": 0.0042
+    },
+    "scaled_unet": {
+      "ssim": 0.9824,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 18,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8415,
+      "lpips": 0.0042
+    },
+    "scaled_unet": {
+      "ssim": 0.9827,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 19,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8415,
+      "lpips": 0.0042
+    },
+    "scaled_unet": {
+      "ssim": 0.9827,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 20,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8415,
+      "lpips": 0.0042
+    },
+    "scaled_unet": {
+      "ssim": 0.9827,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 21,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8415,
+      "lpips": 0.0042
+    },
+    "scaled_unet": {
+      "ssim": 0.9827,
+      "lpips": 0.0016
+    }
+  },
+  {
+    "frame": 22,
+    "action": "MOVE",
+    "key": "D",
+    "transition": "(3, 4) -> (4, 4)",
+    "is_warmup": false,
+    "original": {
+      "ssim": 0.8415,
+      "lpips": 0.0042
+    },
+    "scaled_unet": {
+      "ssim": 0.9827,
+      "lpips": 0.0016
+    }
+  }
+]

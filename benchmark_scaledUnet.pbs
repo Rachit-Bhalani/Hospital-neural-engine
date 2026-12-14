@@ -1,0 +1,41 @@
+#!/bin/bash
+#PBS -P col870.cs1230961.course
+#PBS -N bench_scaled
+#PBS -l select=1:ngpus=1:ncpus=4
+#PBS -l walltime=00:30:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/benchmark_scaledUnet_output.log
+
+# ==============================================================================
+# IIT Delhi Pragya Cluster: Scaled U-Net Benchmark PBS Script (30 Steps, 242M Params)
+# Evaluates on the exact 23 frames from runs/benchmark_original/samples
+# ==============================================================================
+
+export PYTHONUNBUFFERED=1
+
+# Setup network proxy
+export http_proxy=http://proxy22.iitd.ernet.in:3128
+export https_proxy=http://proxy22.iitd.ernet.in:3128
+export ftp_proxy=http://proxy22.iitd.ernet.in:3128
+
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+if [ -f ".venv/bin/activate" ]; then
+    source ".venv/bin/activate"
+fi
+echo "Activated Python: $(which python3)"
+
+echo "Running Scaled U-Net (242M params) Benchmark on $(hostname) at $(date)"
+nvidia-smi
+
+python3 benchmark_scaledUnet.py \
+    --preset scaled-250m \
+    --steps 30 \
+    --order 1 \
+    --frames 20 \
+    --warmup 3 \
+    --from-original runs/benchmark_original/samples \
+    --dump runs/benchmark_scaledUnet \
+    --out runs/bench_scaledUnet.json
+
+echo "Benchmark completed at $(date)"

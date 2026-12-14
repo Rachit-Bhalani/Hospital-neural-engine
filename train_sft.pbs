@@ -1,0 +1,51 @@
+#!/bin/bash
+#PBS -N qwen_sft_hospital
+#PBS -l select=1:ncpus=16:mpiprocs=1:ngpus=3:mem=64gb
+#PBS -l walltime=06:00:00
+#PBS -j oe
+#PBS -o job_output.log
+
+# ==============================================================================
+# IIT Delhi Pragya Cluster (pragya.iitd.ac.in) PBS Batch Script
+# ==============================================================================
+
+# 1. Go to scratch folder and enter diamond-world-model
+cd ~/scratch
+cd diamond-world-model
+
+# 2. Activate the virtual environment
+if [ -f ".venv-diamond/bin/activate" ]; then
+    source .venv-diamond/bin/activate
+elif [ -f ".venv/bin/activate" ]; then
+    source .venv/bin/activate
+else
+    source .venv-diamond/bin/activate
+fi
+echo "Activated Python: $(which python)"
+
+# 3. Go back to scratch and enter hospital_neural_engine
+cd ~/scratch
+cd hospital_neural_engine
+
+echo "Current working directory: $(pwd)"
+echo "Job started on $(hostname) at $(date)"
+echo "Assigned CUDA Devices: $CUDA_VISIBLE_DEVICES"
+nvidia-smi
+
+# 4. Launch training with automatic resume
+python qwen_sft.py \
+    --local-files-only \
+    --resume auto \
+    --steps 13632 \
+    --batch-size 1 \
+    --lr 1e-4 \
+    --lora-rank 16 \
+    --change-weight 20.0 \
+    --lambda-lpips 1.0 \
+    --val-every 100 \
+    --save-every 500 \
+    --dump-every 50 \
+    --out runs/qwen_sft_hospital \
+    --dump-dir runs/qwen_sft_hospital/samples
+
+echo "Job finished at $(date)"

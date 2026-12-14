@@ -1,0 +1,50 @@
+{
+  "info": {
+    "platform": "Linux-5.14.0-570.12.1.el9_6.x86_64-x86_64-with-glibc2.34",
+    "torch": "2.7.1+cu126",
+    "device": "cuda",
+    "name": "NVIDIA A100-SXM4-80GB",
+    "total_mem_gb": 85.1,
+    "capability": "8.0",
+    "cuda": "12.6"
+  },
+  "frames": 15,
+  "warmup": 3,
+  "configs": [
+    {
+      "encode": {
+        "mean_ms": 100.9,
+        "p50_ms": 101.1,
+        "p90_ms": 101.3,
+        "std_ms": 0.5
+      },
+      "denoise": {
+        "mean_ms": 352.2,
+        "p50_ms": 352.2,
+        "p90_ms": 352.5,
+        "std_ms": 0.3
+      },
+      "decode": {
+        "mean_ms": 152.5,
+        "p50_ms": 152.4,
+        "p90_ms": 153.0,
+        "std_ms": 0.4
+      },
+      "upsample": {
+        "mean_ms": 0.0,
+        "p50_ms": 0.0,
+        "p90_ms": 0.0,
+        "std_ms": 0.0
+      },
+      "total": {
+        "mean_ms": 605.5,
+        "p50_ms": 605.7,
+        "p90_ms": 606.5,
+        "std_ms": 1.0
+      },
+      "fps": 1.65,
+      "denoise_steps": 20,
+      "n_timed": 15
+    }
+  ]
+}

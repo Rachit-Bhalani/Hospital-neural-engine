@@ -1,0 +1,592 @@
+{
+  "model": "Qwen/Qwen-Image-Edit-2511",
+  "device": {
+    "platform": "Linux-5.14.0-570.12.1.el9_6.x86_64-x86_64-with-glibc2.34",
+    "torch": "2.7.1+cu126",
+    "device": "cuda",
+    "name": "NVIDIA A100-SXM4-80GB",
+    "total_mem_gb": 85.1,
+    "capability": "8.0",
+    "cuda": "12.6"
+  },
+  "frames": 20,
+  "warmup": 3,
+  "steps": 40,
+  "true_cfg_scale": 4.0,
+  "guidance_scale": 1.0,
+  "frames_detail": [
+    {
+      "frame": 0,
+      "warmup": true,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          1,
+          1
+        ],
+        "to": [
+          2,
+          1
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (1, 1) to grid coordinates (2, 1). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 89897.81,
+      "ssim": 0.8787,
+      "lpips": 0.0073,
+      "clip_iqa_pred": 0.4627,
+      "clip_iqa_gt": 0.3714
+    },
+    {
+      "frame": 1,
+      "warmup": true,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          2,
+          1
+        ],
+        "to": [
+          2,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (2, 1) to grid coordinates (2, 2). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 82132.44,
+      "ssim": 0.8872,
+      "lpips": 0.0068,
+      "clip_iqa_pred": 0.4966,
+      "clip_iqa_gt": 0.3724
+    },
+    {
+      "frame": 2,
+      "warmup": true,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          2,
+          2
+        ],
+        "to": [
+          3,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (2, 2) to grid coordinates (3, 2). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 82522.9,
+      "ssim": 0.8896,
+      "lpips": 0.0059,
+      "clip_iqa_pred": 0.3605,
+      "clip_iqa_gt": 0.4401
+    },
+    {
+      "frame": 3,
+      "warmup": false,
+      "action_name": "TREAT",
+      "requested_key": "Space",
+      "key_used": "Space",
+      "action_id": 4,
+      "transition": {
+        "target": "patient_1",
+        "int_changes": {
+          "patient_treated": [
+            0,
+            1
+          ],
+          "total_score": [
+            0,
+            1
+          ]
+        }
+      },
+      "prompt": "Treat the patient_1 at grid coordinates (2, 2). Keep the board and all sprites unchanged except for the visual effect of completing this action. Update the HUD only as required by the action.",
+      "elapsed_ms": 82485.83,
+      "ssim": 0.9321,
+      "lpips": 0.0024,
+      "clip_iqa_pred": 0.4525,
+      "clip_iqa_gt": 0.4328
+    },
+    {
+      "frame": 4,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          3,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (3, 2) to grid coordinates (3, 3). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 82970.84,
+      "ssim": 0.8604,
+      "lpips": 0.0096,
+      "clip_iqa_pred": 0.5474,
+      "clip_iqa_gt": 0.3593
+    },
+    {
+      "frame": 5,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "A",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": {
+        "from": [
+          3,
+          3
+        ],
+        "to": [
+          2,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite left from grid coordinates (3, 3) to grid coordinates (2, 3). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 82674.03,
+      "ssim": 0.8515,
+      "lpips": 0.0099,
+      "clip_iqa_pred": 0.5189,
+      "clip_iqa_gt": 0.3612
+    },
+    {
+      "frame": 6,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "S",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": {
+        "from": [
+          2,
+          3
+        ],
+        "to": [
+          2,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite down from grid coordinates (2, 3) to grid coordinates (2, 2). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 82815.84,
+      "ssim": 0.874,
+      "lpips": 0.0087,
+      "clip_iqa_pred": 0.4427,
+      "clip_iqa_gt": 0.3638
+    },
+    {
+      "frame": 7,
+      "warmup": false,
+      "action_name": "TREAT",
+      "requested_key": "Space",
+      "key_used": "Space",
+      "action_id": 4,
+      "transition": {
+        "target": "patient_1",
+        "int_changes": {
+          "patient_treated": [
+            1,
+            2
+          ],
+          "total_score": [
+            1,
+            2
+          ]
+        }
+      },
+      "prompt": "Treat the patient_1 at grid coordinates (2, 2). Keep the board and all sprites unchanged except for the visual effect of completing this action. Update the HUD only as required by the action.",
+      "elapsed_ms": 82695.35,
+      "ssim": 0.9136,
+      "lpips": 0.0037,
+      "clip_iqa_pred": 0.3729,
+      "clip_iqa_gt": 0.3711
+    },
+    {
+      "frame": 8,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          2,
+          2
+        ],
+        "to": [
+          2,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (2, 2) to grid coordinates (2, 3). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83046.14,
+      "ssim": 0.8906,
+      "lpips": 0.0055,
+      "clip_iqa_pred": 0.3282,
+      "clip_iqa_gt": 0.369
+    },
+    {
+      "frame": 9,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          2,
+          3
+        ],
+        "to": [
+          3,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (2, 3) to grid coordinates (3, 3). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83109.35,
+      "ssim": 0.8849,
+      "lpips": 0.0075,
+      "clip_iqa_pred": 0.5161,
+      "clip_iqa_gt": 0.3547
+    },
+    {
+      "frame": 10,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "S",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": {
+        "from": [
+          3,
+          3
+        ],
+        "to": [
+          3,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite down from grid coordinates (3, 3) to grid coordinates (3, 2). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83183.17,
+      "ssim": 0.906,
+      "lpips": 0.005,
+      "clip_iqa_pred": 0.3605,
+      "clip_iqa_gt": 0.431
+    },
+    {
+      "frame": 11,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          4,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (3, 2) to grid coordinates (4, 2). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83202.34,
+      "ssim": 0.8977,
+      "lpips": 0.0055,
+      "clip_iqa_pred": 0.4392,
+      "clip_iqa_gt": 0.334
+    },
+    {
+      "frame": 12,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "A",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": {
+        "from": [
+          4,
+          2
+        ],
+        "to": [
+          3,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite left from grid coordinates (4, 2) to grid coordinates (3, 2). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83262.35,
+      "ssim": 0.8909,
+      "lpips": 0.006,
+      "clip_iqa_pred": 0.3523,
+      "clip_iqa_gt": 0.431
+    },
+    {
+      "frame": 13,
+      "warmup": false,
+      "action_name": "TREAT",
+      "requested_key": "Space",
+      "key_used": "Space",
+      "action_id": 4,
+      "transition": {
+        "target": "patient_1",
+        "int_changes": {
+          "patient_treated": [
+            2,
+            3
+          ],
+          "total_score": [
+            2,
+            3
+          ]
+        }
+      },
+      "prompt": "Treat the patient_1 at grid coordinates (2, 2). Keep the board and all sprites unchanged except for the visual effect of completing this action. Update the HUD only as required by the action.",
+      "elapsed_ms": 83037.24,
+      "ssim": 0.9001,
+      "lpips": 0.0049,
+      "clip_iqa_pred": 0.426,
+      "clip_iqa_gt": 0.4276
+    },
+    {
+      "frame": 14,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          3,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (3, 2) to grid coordinates (3, 3). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83344.53,
+      "ssim": 0.8682,
+      "lpips": 0.008,
+      "clip_iqa_pred": 0.4415,
+      "clip_iqa_gt": 0.348
+    },
+    {
+      "frame": 15,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          3,
+          3
+        ],
+        "to": [
+          3,
+          4
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (3, 3) to grid coordinates (3, 4). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83378.65,
+      "ssim": 0.8692,
+      "lpips": 0.0093,
+      "clip_iqa_pred": 0.5628,
+      "clip_iqa_gt": 0.2777
+    },
+    {
+      "frame": 16,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "A",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": {
+        "from": [
+          3,
+          4
+        ],
+        "to": [
+          2,
+          4
+        ]
+      },
+      "prompt": "Move the player_admin sprite left from grid coordinates (3, 4) to grid coordinates (2, 4). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 82901.69,
+      "ssim": 0.9001,
+      "lpips": 0.0058,
+      "clip_iqa_pred": 0.3915,
+      "clip_iqa_gt": 0.4154
+    },
+    {
+      "frame": 17,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "A",
+      "key_used": "A",
+      "action_id": 2,
+      "transition": {
+        "from": [
+          2,
+          4
+        ],
+        "to": [
+          1,
+          4
+        ]
+      },
+      "prompt": "Move the player_admin sprite left from grid coordinates (2, 4) to grid coordinates (1, 4). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 82741.83,
+      "ssim": 0.8976,
+      "lpips": 0.0058,
+      "clip_iqa_pred": 0.4877,
+      "clip_iqa_gt": 0.3888
+    },
+    {
+      "frame": 18,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "S",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": {
+        "from": [
+          1,
+          4
+        ],
+        "to": [
+          1,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite down from grid coordinates (1, 4) to grid coordinates (1, 3). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 82901.61,
+      "ssim": 0.871,
+      "lpips": 0.0062,
+      "clip_iqa_pred": 0.2819,
+      "clip_iqa_gt": 0.3697
+    },
+    {
+      "frame": 19,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          1,
+          3
+        ],
+        "to": [
+          2,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (1, 3) to grid coordinates (2, 3). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83034.57,
+      "ssim": 0.869,
+      "lpips": 0.0077,
+      "clip_iqa_pred": 0.4316,
+      "clip_iqa_gt": 0.3553
+    },
+    {
+      "frame": 20,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "S",
+      "key_used": "S",
+      "action_id": 1,
+      "transition": {
+        "from": [
+          2,
+          3
+        ],
+        "to": [
+          2,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite down from grid coordinates (2, 3) to grid coordinates (2, 2). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83098.98,
+      "ssim": 0.8676,
+      "lpips": 0.0085,
+      "clip_iqa_pred": 0.3972,
+      "clip_iqa_gt": 0.362
+    },
+    {
+      "frame": 21,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "D",
+      "key_used": "D",
+      "action_id": 3,
+      "transition": {
+        "from": [
+          2,
+          2
+        ],
+        "to": [
+          3,
+          2
+        ]
+      },
+      "prompt": "Move the player_admin sprite right from grid coordinates (2, 2) to grid coordinates (3, 2). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83172.15,
+      "ssim": 0.9073,
+      "lpips": 0.0046,
+      "clip_iqa_pred": 0.3492,
+      "clip_iqa_gt": 0.4276
+    },
+    {
+      "frame": 22,
+      "warmup": false,
+      "action_name": "MOVE",
+      "requested_key": "W",
+      "key_used": "W",
+      "action_id": 0,
+      "transition": {
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          3,
+          3
+        ]
+      },
+      "prompt": "Move the player_admin sprite up from grid coordinates (3, 2) to grid coordinates (3, 3). Keep the entire board, all other sprites, their positions, the background, and the HUD unchanged. Only make the requested movement.",
+      "elapsed_ms": 83145.36,
+      "ssim": 0.8778,
+      "lpips": 0.0068,
+      "clip_iqa_pred": 0.502,
+      "clip_iqa_gt": 0.348
+    }
+  ],
+  "summary": {
+    "n_timed": 20,
+    "mean_ms": 83010.09,
+    "p50_ms": 83041.69,
+    "p90_ms": 83270.57,
+    "std_ms": 230.74,
+    "fps": 0.012,
+    "mean_ssim": 0.8865,
+    "mean_lpips": 0.0066,
+    "mean_clip_iqa_pred": 0.4301,
+    "mean_clip_iqa_gt": 0.3764
+  }
+}

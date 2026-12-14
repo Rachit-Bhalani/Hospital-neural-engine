@@ -1,0 +1,31 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+
+# Large model weights & training checkpoints (>100 MB blocked by GitHub)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Logs & archives
+*.log
+*.zip
+
+# Broken local absolute symlink (lives at ../rollout_fix)
+/rollout_fix
+
+# IDE & OS clutter
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

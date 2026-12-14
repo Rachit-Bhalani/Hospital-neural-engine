@@ -1,0 +1,25 @@
+#!/bin/bash
+#PBS -P neuro.symbolic.spons
+#PBS -q standard
+#PBS -N realistic_hosp_10
+#PBS -l select=1:ngpus=2:ncpus=8:mem=128gb
+#PBS -l walltime=01:00:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/realistic_hosp_10steps.log
+
+export PYTHONUNBUFFERED=1
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+export HF_HUB_CACHE=/home/cse/staff/sanyam.cstaff/.cache/huggingface/hub
+export HF_HOME=/home/cse/staff/sanyam.cstaff/.cache/huggingface
+export HF_HUB_OFFLINE=1
+
+source /home/cse/btech/cs1230961/hospital_neural_engine/.venv/bin/activate
+
+# Full realistic 4x4 hospital 10-step rollout matching runs/rollout_10_steps
+python3 rollout_realistic_hospital_10steps.py \
+    --out runs/opensource_realistic_hospital_10_steps \
+    --seed 42 \
+    --steps 30 \
+    --cfg 4.0 \
+    --max-retries 2

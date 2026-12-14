@@ -1,0 +1,1 @@
+Treat the patient_1 at grid coordinates (2, 2). The second input image is the spatial conditioning map. Use it only as positional guidance if it contains spatial information; do not reproduce the heatmap or its colors. Keep the board and all sprites unchanged except for the visual effect of completing this action. Update the HUD only as required by the action.

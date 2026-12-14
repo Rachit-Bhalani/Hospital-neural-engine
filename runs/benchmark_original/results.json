@@ -1,0 +1,256 @@
+{
+  "info": {
+    "platform": "Linux-5.14.0-570.12.1.el9_6.x86_64-x86_64-with-glibc2.34",
+    "torch": "2.7.1+cu126",
+    "device": "cuda",
+    "name": "NVIDIA A100-SXM4-80GB",
+    "total_mem_gb": 85.1,
+    "capability": "8.0",
+    "cuda": "12.6"
+  },
+  "frames": 20,
+  "warmup": 3,
+  "configs": [
+    {
+      "encode": {
+        "mean_ms": 102.4,
+        "p50_ms": 102.5,
+        "p90_ms": 103.1,
+        "std_ms": 0.7
+      },
+      "denoise": {
+        "mean_ms": 551.8,
+        "p50_ms": 551.1,
+        "p90_ms": 553.9,
+        "std_ms": 1.8
+      },
+      "decode": {
+        "mean_ms": 154.2,
+        "p50_ms": 154.0,
+        "p90_ms": 154.8,
+        "std_ms": 0.4
+      },
+      "upsample": {
+        "mean_ms": 0.0,
+        "p50_ms": 0.0,
+        "p90_ms": 0.0,
+        "std_ms": 0.0
+      },
+      "total": {
+        "mean_ms": 808.4,
+        "p50_ms": 807.7,
+        "p90_ms": 810.9,
+        "std_ms": 2.0
+      },
+      "fps": 1.24,
+      "denoise_steps": 30,
+      "n_timed": 20,
+      "mean_ssim": 0.8408,
+      "mean_lpips": 0.0044,
+      "mean_clip_iqa_pred": 0.3227,
+      "mean_clip_iqa_gt": 0.3578,
+      "timed_records": [
+        {
+          "frame": 3,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 810.66,
+          "ssim": 0.8415,
+          "lpips": 0.0042,
+          "clip_iqa_pred": 0.3372,
+          "clip_iqa_gt": 0.3953
+        },
+        {
+          "frame": 4,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 808.72,
+          "ssim": 0.8415,
+          "lpips": 0.0042,
+          "clip_iqa_pred": 0.3372,
+          "clip_iqa_gt": 0.3953
+        },
+        {
+          "frame": 5,
+          "action_name": "MOVE",
+          "key_used": "A",
+          "elapsed_ms": 806.68,
+          "ssim": 0.8395,
+          "lpips": 0.0046,
+          "clip_iqa_pred": 0.3296,
+          "clip_iqa_gt": 0.2778
+        },
+        {
+          "frame": 6,
+          "action_name": "MOVE",
+          "key_used": "A",
+          "elapsed_ms": 806.47,
+          "ssim": 0.8395,
+          "lpips": 0.0046,
+          "clip_iqa_pred": 0.3296,
+          "clip_iqa_gt": 0.2778
+        },
+        {
+          "frame": 7,
+          "action_name": "MOVE",
+          "key_used": "S",
+          "elapsed_ms": 814.03,
+          "ssim": 0.8422,
+          "lpips": 0.0041,
+          "clip_iqa_pred": 0.3507,
+          "clip_iqa_gt": 0.3547
+        },
+        {
+          "frame": 8,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 805.38,
+          "ssim": 0.8405,
+          "lpips": 0.0046,
+          "clip_iqa_pred": 0.2648,
+          "clip_iqa_gt": 0.3528
+        },
+        {
+          "frame": 9,
+          "action_name": "MOVE",
+          "key_used": "A",
+          "elapsed_ms": 807.76,
+          "ssim": 0.8395,
+          "lpips": 0.0046,
+          "clip_iqa_pred": 0.3296,
+          "clip_iqa_gt": 0.2778
+        },
+        {
+          "frame": 10,
+          "action_name": "MOVE",
+          "key_used": "A",
+          "elapsed_ms": 808.55,
+          "ssim": 0.8395,
+          "lpips": 0.0046,
+          "clip_iqa_pred": 0.3296,
+          "clip_iqa_gt": 0.2778
+        },
+        {
+          "frame": 11,
+          "action_name": "MOVE",
+          "key_used": "A",
+          "elapsed_ms": 810.76,
+          "ssim": 0.8395,
+          "lpips": 0.0046,
+          "clip_iqa_pred": 0.3296,
+          "clip_iqa_gt": 0.2778
+        },
+        {
+          "frame": 12,
+          "action_name": "MOVE",
+          "key_used": "A",
+          "elapsed_ms": 807.11,
+          "ssim": 0.84,
+          "lpips": 0.0044,
+          "clip_iqa_pred": 0.3207,
+          "clip_iqa_gt": 0.422
+        },
+        {
+          "frame": 13,
+          "action_name": "MOVE",
+          "key_used": "A",
+          "elapsed_ms": 807.21,
+          "ssim": 0.8401,
+          "lpips": 0.0044,
+          "clip_iqa_pred": 0.2768,
+          "clip_iqa_gt": 0.3939
+        },
+        {
+          "frame": 14,
+          "action_name": "MOVE",
+          "key_used": "S",
+          "elapsed_ms": 807.24,
+          "ssim": 0.8392,
+          "lpips": 0.0044,
+          "clip_iqa_pred": 0.3152,
+          "clip_iqa_gt": 0.3738
+        },
+        {
+          "frame": 15,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 807.27,
+          "ssim": 0.8426,
+          "lpips": 0.0044,
+          "clip_iqa_pred": 0.345,
+          "clip_iqa_gt": 0.3547
+        },
+        {
+          "frame": 16,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 807.62,
+          "ssim": 0.8405,
+          "lpips": 0.0046,
+          "clip_iqa_pred": 0.2648,
+          "clip_iqa_gt": 0.3528
+        },
+        {
+          "frame": 17,
+          "action_name": "MOVE",
+          "key_used": "W",
+          "elapsed_ms": 807.11,
+          "ssim": 0.8429,
+          "lpips": 0.0042,
+          "clip_iqa_pred": 0.3082,
+          "clip_iqa_gt": 0.3953
+        },
+        {
+          "frame": 18,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 811.7,
+          "ssim": 0.8415,
+          "lpips": 0.0042,
+          "clip_iqa_pred": 0.3372,
+          "clip_iqa_gt": 0.3953
+        },
+        {
+          "frame": 19,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 807.94,
+          "ssim": 0.8415,
+          "lpips": 0.0042,
+          "clip_iqa_pred": 0.3372,
+          "clip_iqa_gt": 0.3953
+        },
+        {
+          "frame": 20,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 807.24,
+          "ssim": 0.8415,
+          "lpips": 0.0042,
+          "clip_iqa_pred": 0.3372,
+          "clip_iqa_gt": 0.3953
+        },
+        {
+          "frame": 21,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 809.85,
+          "ssim": 0.8415,
+          "lpips": 0.0042,
+          "clip_iqa_pred": 0.3372,
+          "clip_iqa_gt": 0.3953
+        },
+        {
+          "frame": 22,
+          "action_name": "MOVE",
+          "key_used": "D",
+          "elapsed_ms": 808.58,
+          "ssim": 0.8415,
+          "lpips": 0.0042,
+          "clip_iqa_pred": 0.3372,
+          "clip_iqa_gt": 0.3953
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -P neuro.symbolic.spons
+#PBS -q debug
+#PBS -N realistic_repair
+#PBS -l select=1:ngpus=2:ncpus=8:mem=128gb
+#PBS -l walltime=00:30:00
+#PBS -j oe
+#PBS -o /home/cse/btech/cs1230961/hospital_neural_engine/realistic_hosp_polish.log
+
+export PYTHONUNBUFFERED=1
+cd /home/cse/btech/cs1230961/hospital_neural_engine
+
+export HF_HUB_CACHE=/home/cse/staff/sanyam.cstaff/.cache/huggingface/hub
+export HF_HOME=/home/cse/staff/sanyam.cstaff/.cache/huggingface
+export HF_HUB_OFFLINE=1
+
+source /home/cse/btech/cs1230961/hospital_neural_engine/.venv/bin/activate
+
+python3 finish_realistic_hospital_polish.py
